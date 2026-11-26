@@ -1,0 +1,11 @@
+MAVEN_JAVA
+maven-archetype-quickstart
+version >=1.4
+
+maven build goals clean install.
+
+MAVEN_WEB                              
+maven-archetype-webapp
+version >=1.4
+
+
